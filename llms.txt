@@ -20,6 +20,10 @@
 - Lore uses approval gates for external sends, posts, bookings, purchases, and other actions that represent a team or spend money.
 - Lore handles one mission at a time. Integrations and availability can change.
 
+## Partners
+- https://www.loregroupchat.com/investors/ - For investors: lore is a private, invite-only club of the strongest student founders and builders at Stanford and Cornell. Investors get curated intros to members, a sponsored dinner with 8 hand-picked members, and a seat at demo night. Partners at BoxGroup, Menlo, and Dream Machine are members.
+- https://www.loregroupchat.com/companies/ - For companies: recruiting access to top student builders through sponsored dinners (the company hosts 8 hand-picked members), demo night sponsorship, portfolio-wide plans for funds, and an annual plan option.
+
 ## Legal
 - https://www.loregroupchat.com/privacy/
 - https://www.loregroupchat.com/terms/
