@@ -47,6 +47,14 @@
     {
       "source": "/stats/live.json",
       "destination": "https://host.loresocial.net/stats/live.json"
+    },
+    {
+      "source": "/apply",
+      "destination": "https://host.loresocial.net/apply"
+    },
+    {
+      "source": "/apply/:path*",
+      "destination": "https://host.loresocial.net/apply/:path*"
     }
   ],
   "redirects": [
