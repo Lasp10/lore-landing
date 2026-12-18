@@ -55,6 +55,10 @@
     {
       "source": "/apply/:path*",
       "destination": "https://host.loresocial.net/apply/:path*"
+    },
+    {
+      "source": "/membership",
+      "destination": "https://host.loresocial.net/membership"
     }
   ],
   "redirects": [
