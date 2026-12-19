@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /me
+Disallow: /admin/
+Disallow: /vault/
+Disallow: /claim/
 
 Sitemap: https://loresocial.net/sitemap.xml

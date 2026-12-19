@@ -67,6 +67,16 @@
   ],
   "redirects": [
     {
+      "source": "/faq/",
+      "destination": "/questions/",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/questions/",
+      "permanent": true
+    },
+    {
       "source": "/guide",
       "destination": "/",
       "permanent": false
