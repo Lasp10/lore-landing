@@ -1,23 +1,20 @@
-/* Privacy and Terms in the club look (2026-12-19): ivory paper, warm ink, Newsreader, a quiet footer. */
-@font-face{font-family:"Newsreader";font-style:normal;font-weight:200 800;font-display:swap;src:url(/fonts/newsreader-latin-v26.woff2) format("woff2")}
-:root{--paper:#f5f1ea;--ink:#1d1b17;--mute:#8a8478;--line:rgba(29,27,23,.22)}
+/* Privacy and Terms in the site look (2026-12-19): white, black EB Garamond, a centered capital title. No grey. */
+@font-face{font-family:"EB Garamond";font-style:normal;font-weight:400 800;font-display:swap;src:url(/fonts/eb-garamond-latin.woff2) format("woff2")}
+@font-face{font-family:"EB Garamond";font-style:italic;font-weight:400 800;font-display:swap;src:url(/fonts/eb-garamond-latin-italic.woff2) format("woff2")}
 *{box-sizing:border-box}
-html{background:var(--paper)}
-body{margin:0;color:var(--ink);background:var(--paper);font:350 18px/1.65 "Newsreader","Times New Roman",Times,serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-::selection{background:var(--ink);color:var(--paper)}
-.wrap{max-width:640px;margin:0 auto;padding:clamp(36px,7vh,72px) 24px 0}
-.brand{display:block;width:62px;margin:0 auto clamp(56px,10vh,96px)}
-.brand svg{display:block;width:100%;height:auto}
-.brand svg path{fill:var(--ink)}
-h1{margin:0 0 10px;text-align:center;font-size:clamp(28px,4.4vw,38px);line-height:1.15;font-weight:300;letter-spacing:-.012em}
-.meta{margin:0 0 48px;text-align:center;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
-.lead{font-size:20px;line-height:1.55;margin:0 0 36px}
-h2{margin:44px 0 10px;font-size:11px;line-height:1.6;letter-spacing:.24em;text-transform:uppercase;font-weight:450}
+html{background:#fff}
+body{margin:0;color:#111;background:#fff;font:400 20px/1.65 "EB Garamond",Garamond,Georgia,serif;font-variant-numeric:oldstyle-nums;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.wrap{max-width:680px;margin:0 auto;padding:clamp(40px,7vh,72px) 24px 0}
+.top{text-align:center;margin-bottom:clamp(56px,10vh,96px)}
+.title{display:inline-block;font-weight:600;font-size:clamp(30px,4.2vw,40px);line-height:1.1;letter-spacing:.02em;color:#111;text-decoration:none}
+.menu{margin-top:22px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 30px;font-size:19px;font-weight:500}
+.menu a{text-decoration:none}
+h1{margin:0 0 6px;font-size:clamp(32px,4.6vw,44px);line-height:1.15;font-weight:600}
+.meta{margin:0 0 36px;font-style:italic}
+.lead{font-size:22px;line-height:1.55;margin:0 0 36px}
+h2{margin:40px 0 8px;font-size:25px;line-height:1.25;font-weight:600}
 p{margin:0 0 16px}
 ul{margin:0 0 16px;padding-left:22px}li{margin:6px 0}
-a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-decoration-thickness:1px;text-underline-offset:3px}
-a:hover{text-decoration-color:var(--ink)}
-footer{margin-top:80px;padding:28px 0 30px;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 30px;font-size:11px;line-height:1.6;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
-footer a{color:inherit;text-decoration:none}
-footer a:hover{color:var(--ink)}
-@media(max-width:600px){body{font-size:17px}footer{gap:2px 24px}footer>span:first-child{flex-basis:100%;text-align:center}}
+a{color:#111;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+footer{margin-top:72px;padding:24px 0 32px;display:flex;justify-content:center;flex-wrap:wrap;gap:4px 26px;font-size:17px}
+@media(max-width:600px){body{font-size:19px}.menu{gap:6px 22px;font-size:18px}}
