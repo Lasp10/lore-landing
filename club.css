@@ -60,3 +60,4 @@ footer{padding:24px 24px 32px;display:flex;justify-content:center;flex-wrap:wrap
 .center p+p{margin-top:.75em}
 .center .go{margin-top:1.8em}
 main.center{display:flex;flex-direction:column;justify-content:center}
+.center .seal{display:block;width:132px;height:132px;margin:0 auto 2em}

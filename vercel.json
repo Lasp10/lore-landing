@@ -57,6 +57,10 @@
       "destination": "https://host.loresocial.net/apply/:path*"
     },
     {
+      "source": "/rc/:path*",
+      "destination": "https://host.loresocial.net/rc/:path*"
+    },
+    {
       "source": "/membership",
       "destination": "https://host.loresocial.net/membership"
     }
