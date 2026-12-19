@@ -53,3 +53,10 @@ form{margin-top:48px}
 
 footer{padding:24px 24px 32px;display:flex;justify-content:center;flex-wrap:wrap;gap:4px 26px;font-size:17px}
 @media (max-width:600px){body{font-size:19px}.menu{gap:6px 22px;font-size:18px}main{padding-left:20px;padding-right:20px}.sub{font-size:21px}}
+/* SG's homepage (2026-12-19 18:05Z): centered, few words */
+.center{text-align:center}
+.center h1{font-weight:500;font-size:clamp(40px,6vw,58px);line-height:1.12;margin-bottom:.8em}
+.center p{text-wrap:balance}
+.center p+p{margin-top:.75em}
+.center .go{margin-top:1.8em}
+main.center{display:flex;flex-direction:column;justify-content:center}

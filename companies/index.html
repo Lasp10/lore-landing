@@ -4,25 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Companies · Lore</title>
-<meta name="description" content="Lore works with a small number of companies.">
+<meta name="description" content="Lore keeps a small number of seats for companies.">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://loresocial.net/companies/">
 <meta property="og:title" content="Lore">
-<meta property="og:description" content="Lore works with a small number of companies.">
+<meta property="og:description" content="Lore keeps a small number of seats for companies.">
 <meta property="og:url" content="https://loresocial.net/companies/">
-<meta property="og:image" content="https://loresocial.net/brand/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://loresocial.net/brand/og.png">
+<meta property="og:image" content="https://loresocial.net/brand/og-club.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://loresocial.net/brand/og-club.png">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/lore-icon-32.png?v=3">
 <link rel="apple-touch-icon" href="/lore-icon-180.png?v=3">
 <link rel="preload" href="/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/club.css?v=3">
+<link rel="stylesheet" href="/club.css?v=4">
 </head>
 <body>
 <header class="top"><a class="title" href="/">LORE</a><nav class="menu"><a href="/apply/request">Request an invitation</a><a href="/me">Members</a></nav></header>
 <main>
+  <div class="center">
   <h1>Companies</h1>
-  <p>Lore works with a small number of companies.</p>
-  <p>Members include investors from Afore Capital, BoxGroup, Menlo Ventures and Village Global.</p>
+  <p>Lore keeps a small number of seats for companies.</p>
+  <p>A seat is a significant commitment.</p>
+  </div>
   <form id="form" novalidate>
     <input type="hidden" name="kind" value="company"><input type="hidden" name="ref" id="ref">
     <div class="hp" aria-hidden="true"><label for="hp">Leave empty</label><input id="hp" name="hp" tabindex="-1" autocomplete="off"></div>
@@ -32,19 +34,23 @@
     <div class="f"><label for="role">Role<span class="opt">Optional</span></label><input id="role" name="role" type="text" autocomplete="organization-title" maxlength="160"></div>
     <div class="f"><label for="website">Website<span class="opt">Optional</span></label><input id="website" name="website" type="url" maxlength="300"></div>
     <div class="f"><span class="lab">Of interest</span><div class="checks"><label><input type="checkbox" name="interest" value="membership">Introductions to members</label><label><input type="checkbox" name="interest" value="annual">An annual arrangement</label><label><input type="checkbox" name="interest" value="sponsored_dinner">A private dinner</label><label><input type="checkbox" name="interest" value="demo_night">Demo night</label><label><input type="checkbox" name="interest" value="portfolio">A fund's portfolio</label></div></div>
+    <div class="f"><label for="budget">What is a seat worth to your company each year?</label><input id="budget" name="budget" type="text" maxlength="200" required></div>
     <div class="f"><label for="size">Team size<span class="opt">Optional</span></label><input id="size" name="size" type="text" maxlength="160"></div>
     <div class="f"><label for="hiring">Roles you are hiring for<span class="opt">Optional</span></label><input id="hiring" name="hiring_for" type="text" maxlength="400"></div>
     <div class="f"><label for="note">Note<span class="opt">Optional</span></label><textarea id="note" name="note" maxlength="2000"></textarea></div>
     <div class="send"><button id="send" type="submit">Send</button><p id="status" class="status" role="status"></p></div>
   </form>
-  <p class="other">See also <a href="/investors/">investors</a>.</p>
+  <p class="other">See also <a href="/investors/">firms</a>.</p>
 </main>
 <footer><span>Lore, San Francisco</span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></footer>
 <script>
 (function(){var f=document.getElementById('form'),b=document.getElementById('send'),s=document.getElementById('status'),busy=false;
 try{var q=new URLSearchParams(location.search).get('ref');if(q)document.getElementById('ref').value=q.slice(0,80)}catch(e){}
 f.addEventListener('submit',async function(e){e.preventDefault();if(busy)return;if(!f.reportValidity())return;busy=true;b.disabled=true;b.textContent='Sending';s.className='status';s.textContent='';
-var fd=new FormData(f),data={};fd.forEach(function(v,k){if(k!=='interest')data[k]=String(v).trim()});data.interest=fd.getAll('interest');
+var fd=new FormData(f),data={};fd.forEach(function(v,k){if(k!=='interest'&&k!=='budget')data[k]=String(v).trim()});data.interest=fd.getAll('interest');
+data.note='What a seat is worth to us each year: '+String(fd.get('budget')||'').trim()+(data.note?'
+
+'+data.note:'');
 try{var r=await fetch('https://host.loregroupchat.com/api/v1/partners/apply',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}),j=await r.json();
 if(!r.ok||!j.ok)throw new Error(j.message||'This did not send. Please try again.');s.textContent='Thank you. The team will reply by email.';f.reset();b.textContent='Sent';}
 catch(err){s.className='status bad';s.textContent=(err&&err.message&&err.message!=='Failed to fetch')?err.message:'This did not send. Please try again.';busy=false;b.disabled=false;b.textContent='Send';}});})();
