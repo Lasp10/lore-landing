@@ -63,6 +63,181 @@
   ],
   "redirects": [
     {
+      "source": "/waitlist",
+      "destination": "/apply/request",
+      "permanent": false
+    },
+    {
+      "source": "/waitlist/",
+      "destination": "/apply/request",
+      "permanent": false
+    },
+    {
+      "source": "/try",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/try/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/start",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/start/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/standards",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/standards/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/v7",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/v7/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/install",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/install/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/ai-agent-for-slack",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/ai-agent-for-slack/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/ai-teammate-for-slack",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/ai-teammate-for-slack/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/slack-memory",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/slack-memory/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/for-startup-teams",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/for-startup-teams/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/stanford",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/stanford/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/harvard",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/harvard/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/cornell",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/cornell/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/brown",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/brown/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/columbia",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/columbia/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/dartmouth",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/dartmouth/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/princeton",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/princeton/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/1-index.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/signup",
       "destination": "https://host.loresocial.net/signup",
       "permanent": false

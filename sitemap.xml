@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.loregroupchat.com/</loc></url>
-  <url><loc>https://www.loregroupchat.com/start/</loc></url>
-  <url><loc>https://www.loregroupchat.com/ai-agent-for-slack/</loc></url>
-  <url><loc>https://www.loregroupchat.com/ai-teammate-for-slack/</loc></url>
-  <url><loc>https://www.loregroupchat.com/slack-memory/</loc></url>
-  <url><loc>https://www.loregroupchat.com/for-startup-teams/</loc></url>
-  <url><loc>https://www.loregroupchat.com/docs/how-lore-works/</loc></url>
-  <url><loc>https://www.loregroupchat.com/privacy/</loc></url>
-  <url><loc>https://www.loregroupchat.com/terms/</loc></url>
-  <url><loc>https://www.loregroupchat.com/standards/</loc></url>
-  <url><loc>https://www.loregroupchat.com/investors/</loc></url>
-  <url><loc>https://www.loregroupchat.com/companies/</loc></url>
+  <url><loc>https://loresocial.net/</loc></url>
+  <url><loc>https://loresocial.net/investors/</loc></url>
+  <url><loc>https://loresocial.net/companies/</loc></url>
+  <url><loc>https://loresocial.net/privacy/</loc></url>
+  <url><loc>https://loresocial.net/terms/</loc></url>
 </urlset>
