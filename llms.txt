@@ -1,5 +1,5 @@
 # Lore
-> Lore is the first AI private club: a private club for founders, investors, operators and students. Members include investors from Afore Capital, BoxGroup, Menlo Ventures and Village Global. Membership is by invitation: someone has to bring you.
+> Lore is the first AI private club: a private club for people who build things early, and the investors who back them. Members include investors from Afore Capital, BoxGroup, Menlo Ventures and Village Global. Membership is by invitation: someone has to bring you.
 
 ## Pages
 - https://loresocial.net/
@@ -11,10 +11,13 @@
 
 ## Questions
 ### What is Lore?
-Lore is a private club for founders, investors, operators and students. Lore is the first private club run with AI. It learns what each member is working toward, and it makes an introduction only when both people say yes. Members meet in person at private dinners. Membership is by invitation.
+Lore is a private club for people who build things early, and for the investors who back them. Lore is the first private club run with AI. It learns what each member is working toward, and it makes an introduction only when both people say yes. Members meet in person at private dinners. Membership is by invitation.
+
+### Who have members been introduced to?
+In its first months, Lore introduced members to angel investors, to partners at firms managing five hundred million and one billion dollars, to investors at Village Global and BoxGroup, and to the founders of companies backed by Y Combinator. Introductions are not announced, and members are never named.
 
 ### Who are the members?
-Members include investors from Afore Capital, BoxGroup, Menlo Ventures and Village Global. Founders, operators and students are admitted by review.
+Students at Stanford, Harvard and Cornell, and founders, operators and investors a few years further along. Members include investors from Afore Capital, BoxGroup, Menlo Ventures and Village Global. They sit at the same table as the students.
 
 ### Is Lore a club for college students?
 Students are members alongside founders and investors. Many study at Stanford, Harvard and Cornell. Admission depends on what a person has already done, not on where they study.
@@ -29,7 +32,7 @@ Yes. Dues are often paid by a member's family. The member is reviewed like every
 Initiation is $2,500. Dues are $1,000 a month. Founding members who join by December 25 pay $500 a month. The $2,500 initiation applies. Dues are often paid by a member's family.
 
 ### What does membership include?
-A first look from investors at Afore Capital, BoxGroup, Menlo Ventures and Village Global at anything a member builds. Introductions by text, to the people worth knowing, when both people say yes. Private dinners at Michelin-starred restaurants in New York, Boston, San Francisco and abroad, at the same table as the investors. AI and cloud credits for anything a member builds. A numbered membership.
+A first look from investors at Afore Capital, BoxGroup, Menlo Ventures and Village Global at anything a member builds. Roles first: the companies behind Lore show members their roles and programs before anyone else. Introductions by text, to the people worth knowing, only when both people say yes. Private dinners at Michelin-starred restaurants in New York, Boston, San Francisco and abroad, at the same table as the investors. AI and cloud credits for anything a member builds. A numbered membership. Numbers are never reissued.
 
 ### How do you join Lore?
 Lore is by invitation. Someone has to bring you. Anyone can request an invitation at loresocial.net/apply/request. Every member is reviewed.
