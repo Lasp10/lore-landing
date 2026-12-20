@@ -1,5 +1,5 @@
 # Lore
-> Lore is a private network for exceptional high school students. Each student is paired with a mentor at Stanford, Harvard or Cornell and introduced to founders and operators in the field they intend to enter. Lore is not college counseling. Price on request.
+> Lore is a private club of founders, engineers and investors. Exceptional high school students join it: each student is paired with a mentor at Stanford, Harvard or Cornell and introduced to founders and operators in the field they intend to enter. Lore is not college counseling. Price on request.
 
 ## Pages
 - https://loresocial.net/
@@ -8,7 +8,7 @@
 
 ## Questions
 ### What is Lore?
-Lore is a private network for exceptional high school students. Each student is paired with a mentor at Stanford, Harvard or Cornell, and introduced to founders and operators in the field they intend to enter. The strongest are introduced to partners at Afore, BoxGroup, Menlo Ventures and Village Global.
+Lore is a private club. Its members have built at Y Combinator companies, Jane Street, OpenAI and Apple, and its patrons are investors at Afore, BoxGroup, Menlo Ventures and Village Global. Exceptional high school students join it. Each student is paired with a mentor at Stanford, Harvard or Cornell, and introduced to founders and operators in the field they intend to enter. The strongest are introduced to partners at Afore, BoxGroup, Menlo Ventures and Village Global.
 
 ### How is Lore different from a college admissions consultant?
 Every applicant to a top college has a consultant, the same activities and the same essay. Admissions officers can tell. A consultant works on the application. Lore works on who a student knows, which cannot be manufactured. Lore is not college counseling.
