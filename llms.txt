@@ -1,53 +1,38 @@
 # Lore
-> Lore is the first AI private club: a private club for people who build things early, and the investors who back them. Members include investors from Afore Capital, BoxGroup, Menlo Ventures and Village Global. Membership is by invitation: someone has to bring you.
+> Lore is a private network for exceptional high school students. Each student is paired with a mentor at Stanford, Harvard or Cornell and introduced to founders and operators in the field they intend to enter. Lore is not college counseling. Price on request.
 
 ## Pages
 - https://loresocial.net/
-- https://loresocial.net/membership
 - https://loresocial.net/questions/
-- https://loresocial.net/apply/request
-- https://loresocial.net/investors/
-- https://loresocial.net/companies/
+- https://loresocial.net/students/apply
 
 ## Questions
 ### What is Lore?
-Lore is a private club for people who build things early, and for the investors who back them. Lore is the first private club run with AI. It learns what each member is working toward, and it makes an introduction only when both people say yes. Members meet in person at private dinners. Membership is by invitation.
+Lore is a private network for exceptional high school students. Each student is paired with a mentor at Stanford, Harvard or Cornell, and introduced to founders and operators in the field they intend to enter. The strongest are introduced to partners at Afore, BoxGroup, Menlo Ventures and Village Global.
 
-### Who have members been introduced to?
-Investors at Village Global and BoxGroup, partners at firms managing billions, angel investors, and the founders of companies backed by Y Combinator. Lore partners with venture firms and with the companies that hire, for exactly this. A member meets the founder hiring for their next job, the investor who funds what they build, and the person who opens the role after that.
+### How is Lore different from a college admissions consultant?
+Every applicant to a top college has a consultant, the same activities and the same essay. Admissions officers can tell. A consultant works on the application. Lore works on who a student knows, which cannot be manufactured. Lore is not college counseling.
 
-### Who are the members?
-Students at Stanford, Harvard and Cornell, and founders, operators and investors a few years further along. Members include investors from Afore Capital, BoxGroup, Menlo Ventures and Village Global. They sit at the same table as the students.
+### Who mentors the students?
+Each student is paired with a mentor at Stanford, Harvard or Cornell, drawn from Lore's members.
 
-### Is Lore a club for college students?
-Students are members alongside founders and investors. Many study at Stanford, Harvard and Cornell. Admission depends on what a person has already done.
+### Who are Lore's members?
+Lore has more than 200 members. They have built at Y Combinator companies, Jane Street, OpenAI and Apple. Some have been featured in the New York Post. Its patrons are investors at Afore, BoxGroup, Menlo Ventures and Village Global. A student's mentor and introductions come from this circle.
 
-### Why would a parent want their son or daughter in Lore?
-The people who open doors early in a career are investors, founders and the peers who will build alongside them. Lore puts a student in the same room as them, at the age when an introduction matters most. Its members will know one another for decades.
+### Who will my child meet?
+Founders and operators in the field your child intends to enter. The strongest students are introduced to partners at Afore, BoxGroup, Menlo Ventures and Village Global.
 
-### Can a parent pay the dues?
-Yes. Dues are often paid by a member's family. The member is reviewed like everyone else. Paying the dues does not buy admission.
+### Which students is Lore for?
+Exceptional high school students. Lore works with a small number of families each year, and places are limited.
 
 ### How much does Lore cost?
-Dues are shared with a candidate on admission, or on request. Dues are often paid by a member's family.
+Price on request. If Lore isn't right for your child in the first 30 days, we refund the year.
 
-### What does membership include?
-A first look from investors at Afore Capital, BoxGroup, Menlo Ventures and Village Global at anything a member builds. Internships and roles at partner companies, shown to members before anyone else. Introductions by text, to the people worth knowing, only when both say yes. Private dinners at Michelin-starred restaurants in New York, Boston, San Francisco and abroad, with the investors at the table. Passes to the year's leading technology conferences and demo days. Guest access to members' clubs in New York, San Francisco and London. AI and cloud credits for anything a member builds.
+### How does a family apply?
+Register interest at loresocial.net/students/apply. The team reads every response, and if there is a place for your child, we will be in touch.
 
-### How do you join Lore?
-Lore is by invitation. Most candidates are brought by a member. A candidate without a member to bring them may request an invitation at loresocial.net/apply/request. The team reads every request.
-
-### How is Lore different from a final club or an alumni club?
-A final club or an alumni club draws from one school. Lore admits members across schools and includes the investors and founders a student would otherwise have to reach alone. Introductions are made only when both people say yes.
-
-### Where does Lore meet?
-Private dinners are held at Michelin-starred restaurants in New York, Boston, San Francisco and abroad. Introductions happen by text, wherever a member is.
-
-### Is a member's information private?
-Yes. Nobody is introduced until both people say yes, and what a member tells their AI stays with them. The privacy policy at loresocial.net/privacy has the details.
-
-### Can a member resign?
-A member may resign at any time.
+### Is my child's information private?
+Yes. Lore does not publish its members. Introductions are never announced, and no family is named.
 
 ## Legal
 - https://loresocial.net/privacy/
