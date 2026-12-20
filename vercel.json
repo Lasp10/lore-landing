@@ -1,6 +1,18 @@
 {
   "rewrites": [
     {
+      "source": "/",
+      "destination": "https://host.loresocial.net/students"
+    },
+    {
+      "source": "/students",
+      "destination": "https://host.loresocial.net/students"
+    },
+    {
+      "source": "/students/:path*",
+      "destination": "https://host.loresocial.net/students/:path*"
+    },
+    {
       "source": "/lore.vcf",
       "destination": "https://host.loresocial.net/lore.vcf"
     },
