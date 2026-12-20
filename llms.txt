@@ -5,6 +5,8 @@
 - https://loresocial.net/
 - https://loresocial.net/questions/
 - https://loresocial.net/students/apply
+- https://loresocial.net/investors/
+- https://loresocial.net/companies/
 
 ## Questions
 ### What is Lore?
