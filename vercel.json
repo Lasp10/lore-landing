@@ -62,7 +62,7 @@
     },
     {
       "source": "/membership",
-      "destination": "https://host.loresocial.net/membership"
+      "destination": "/membership/index.html"
     }
   ],
   "redirects": [
