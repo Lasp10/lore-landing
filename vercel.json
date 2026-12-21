@@ -13,6 +13,22 @@
       "destination": "https://host.loresocial.net/students/:path*"
     },
     {
+      "source": "/membership",
+      "destination": "https://host.loresocial.net/students/membership"
+    },
+    {
+      "source": "/membership/",
+      "destination": "https://host.loresocial.net/students/membership"
+    },
+    {
+      "source": "/questions",
+      "destination": "https://host.loresocial.net/students/questions"
+    },
+    {
+      "source": "/questions/",
+      "destination": "https://host.loresocial.net/students/questions"
+    },
+    {
       "source": "/lore.vcf",
       "destination": "https://host.loresocial.net/lore.vcf"
     },
@@ -71,21 +87,17 @@
     {
       "source": "/rc/:path*",
       "destination": "https://host.loresocial.net/rc/:path*"
-    },
-    {
-      "source": "/membership",
-      "destination": "/membership/index.html"
     }
   ],
   "redirects": [
     {
       "source": "/faq/",
-      "destination": "/questions/",
+      "destination": "/questions",
       "permanent": true
     },
     {
       "source": "/faq",
-      "destination": "/questions/",
+      "destination": "/questions",
       "permanent": true
     },
     {
